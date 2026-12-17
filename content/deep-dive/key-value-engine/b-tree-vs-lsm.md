@@ -54,7 +54,7 @@ The B-tree is a generalization of [binary search tree](https://en.wikipedia.org/
     caption="B-tree"
     number="1" >}}
 
-> Figure 1. The root node is shown at the top of the tree, and in this case happens to contain a single pivot (20), indicating that records with key k where k ≤ 20 are stored in the first child, and records with key k where k > 20 are stored in the second child. The first child contains two pivot keys (11 and 15), indicating that records with key k where k ≤ 11 is stored in the first child, those with 11 < k ≤ 15 are stored in the second child, and those with k > 15 are stored in the third child. The leftmost leaf node contains three values (3, 5, and 7).
+> Figure 1. The root node is shown at the top of the tree, and in this case happens to contain a single pivot (20), indicating that records with key k where k < 20 are stored in the first child, and records with key k where k ≥ 20 are stored in the second child. The first child contains two pivot keys (11 and 15), indicating that records with key k where k < 11 is stored in the first child, those with 11 ≤ k < 15 are stored in the second child, and those with k ≥ 15 are stored in the third child. The leftmost leaf node contains three values (3, 5, and 7).
 
 The term B-tree may refer to a specific design or a general class of designs. In the narrow sense, a B-tree stores keys in its internal nodes but need not store those keys in the records at the leaves. The [B+ tree](https://en.wikipedia.org/wiki/B%2B_tree) is one of the most famous variations of B-tree. The idea behind the B+ tree is that internal nodes only contain keys, and an additional level which contains values is added at the bottom with linked leaves.
 
